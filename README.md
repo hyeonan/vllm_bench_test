@@ -116,3 +116,4 @@ python ~/vllm_qwen35_sharegpt4o/benchmark_qwen_thinking_reasoning_aware.py \
 - `summary.json` and `step_stage.summary.json` are saved with estimated (`*_est`) keys removed.
 - Stage TFLOPS/read/write/memory are measured with request-stage-aware aggregation.
 - Confirm DGX uses the same vLLM major/minor version as your source env for best compatibility.
+# vllm_bench_test
